@@ -64,6 +64,10 @@ auth:
       development:
         clientId: ${AUTH_GITHUB_CLIENT_ID}
         clientSecret: ${AUTH_GITHUB_CLIENT_SECRET}
+        signIn:
+          resolvers:
+            # Looks up a User entity whose name matches the GitHub username
+            - resolver: usernameMatchingUserEntityName
 
 scaffolder:
   # see https://backstage.io/docs/features/software-templates/configuration for software template options
@@ -75,8 +79,12 @@ catalog:
   providers:
     githubOrg:
       id: 'production'
+      githubUrl: https://github.com
       orgs:
         - jun06t-org
+      schedule:
+        frequency: { minutes: 60 }
+        timeout: { minutes: 15 }
   rules:
     - allow: [User, Group, Template, Component, System, API, Resource, Location]
 
