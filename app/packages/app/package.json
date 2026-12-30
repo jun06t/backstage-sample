@@ -18,7 +18,6 @@
     "@backstage-community/plugin-tech-radar": "^2.0.0",
     "@backstage/app-defaults": "^1.8.1",
     "@backstage/catalog-model": "^1.10.4",
-    "@backstage/cli": "^0.37.0",
     "@backstage/core-app-api": "^1.20.9",
     "@backstage/core-components": "^0.18.17",
     "@backstage/core-plugin-api": "^1.13.1",
@@ -48,6 +47,7 @@
     "react-router-dom": "^6.30.6"
   },
   "devDependencies": {
+    "@backstage/cli": "^0.37.0",
     "@backstage/test-utils": "^1.8.1",
     "@playwright/test": "^1.32.3",
     "@testing-library/dom": "^9.0.0",
